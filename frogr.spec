@@ -4,10 +4,10 @@
 Summary:	Tool to Manage Flickr Accounts
 Name:		frogr
 Version:	1.8.1
-Release:	9
+Release:	10
 License:	GPLv3+
 Group:		Graphical desktop/GNOME
-Url:		https://live.gnome.org/Frogr
+Url:		https://wiki.gnome.org/Apps/Frogr
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/frogr/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	intltool
 BuildRequires:	itstool
