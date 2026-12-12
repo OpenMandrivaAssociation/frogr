@@ -3,8 +3,8 @@
 
 Summary:	Tool to Manage Flickr Accounts
 Name:		frogr
-Version:	1.8.1
-Release:	10
+Version:	1.9
+Release:	1
 License:	GPLv3+
 Group:		Graphical desktop/GNOME
 Url:		https://wiki.gnome.org/Apps/Frogr
@@ -15,7 +15,7 @@ BuildRequires:	pkgconfig(glib-2.0)
 BuildRequires:	pkgconfig(gnome-doc-utils)
 BuildRequires:	pkgconfig(gstreamer-%{gstapi})
 BuildRequires:	pkgconfig(gthread-2.0)
-BuildRequires:	pkgconfig(gtk+-3.0)
+BuildRequires:	pkgconfig(gtk4)
 BuildRequires:	pkgconfig(json-glib-1.0)
 BuildRequires:	pkgconfig(libexif)
 BuildRequires:	pkgconfig(libgcrypt)
@@ -34,15 +34,14 @@ descriptions, setting tags and managing sets and groups pools.
 %{_bindir}/%{name}
 %{_datadir}/applications/org.gnome.%{name}.desktop
 %{_datadir}/%{name}/
-#{_datadir}/pixmaps/frogr.xpm
-%{_datadir}/metainfo/org.gnome.frogr.appdata.xml
+%{_datadir}/metainfo/org.gnome.frogr.metainfo.xml
 %{_iconsdir}/*/*/apps/org.gnome.%{name}*.*
 %{_mandir}/man1/frogr.1*
 
 #----------------------------------------------------------------------------
 
 %prep
-%setup -q
+%autosetup -p1
 
 %build
 export CC=gcc
